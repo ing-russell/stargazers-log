@@ -1,0 +1,57 @@
+body {
+  max-width: 48rem;
+  margin: 3rem auto;
+  padding: 0 1.25rem;
+  color: #24292f;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+h1 {
+  margin-bottom: 0.25rem;
+}
+
+.intro {
+  margin-top: 0;
+  color: #57606a;
+}
+
+#starred {
+  margin: 2rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+#starred li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.85rem 0;
+  border-bottom: 1px solid #d8dee4;
+}
+
+#starred a {
+  color: #0969da;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+#starred a:hover {
+  text-decoration: underline;
+}
+
+.starred-date {
+  color: #57606a;
+  white-space: nowrap;
+}
+
+#status {
+  color: #57606a;
+}
+
+@media (max-width: 32rem) {
+  #starred li {
+    flex-direction: column;
+    gap: 0.2rem;
+  }
+}
